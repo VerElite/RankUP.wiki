@@ -1,2 +1,12 @@
 #            Welcome to the RankUP ```WIKI```
 Here is the all The information of RankUP plugin!
+
+## Installation
+
+1. Download the plugin from [RankUP](https://www.spigotmc.org/resources/exonum-rankup.78229/)
+
+2. Put the RankUP.jar on your plugins.
+
+3. Start your server.
+
+4. And your done.
