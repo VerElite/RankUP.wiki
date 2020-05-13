@@ -1,0 +1,44 @@
+# All Configurations
+
+Shows all the information example of each ranks/prestiges/settings.yml configurations
+
+## Rank's Configuration
+
+```currentRank:
+   name: 'Default'
+   id: 1
+   prefix: '&7Default'
+   upgraded-commands:
+   - 'broadcast {PLAYER} has reached to the Default Rank.'
+
+requirements:
+- 'money 5000'
+- 'xp-level 20'
+
+messages:
+  requirements:
+  - '&cError: '
+  - '&4Required: &cXP-level 20'
+  - '&4Required: &cMoney $4000'
+  rankup:
+    apply:
+    - '&7[PrestigeUP] &cSuccessfully Ranked up to Default'
+    confirmation:
+    - '&7[PrestigeUP] &cAre you sure? Type yes or no.'
+```
+ ```name:``` represent the name of the rank.
+
+ ```id:``` represent of the identifier to check what is higher. The more number, the more higher is the number.
+
+ ```prefix:``` represent the prefix of the rank.
+
+ ```upgraded-commands:``` represent after you finally ranked up, it would run the commands
+
+```requirement:``` represent what requirement you need before rank up.
+
+**messages:**
+    ```requirements:``` represent messages send to the player what they need to do before rank up.
+    
+    ```apply:``` represent after they finally ranked up.
+    
+    ```confirmation:``` represent making a confirmation before they want to rank up.
