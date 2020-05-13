@@ -1,6 +1,8 @@
 
 # Requirements
 
+# Format
+```<Requirement> <Integer/String>```
 
 
 ## Money Requirement
@@ -37,7 +39,7 @@ This mean it would check if the player has the amount of xp level to rankup.
 
 Counts the total of player have played. The date are counts in reality time not in-game's time.
 
-```reality-playtime 3d 2h 34m```
+```reality-playtime 3d 2h 34m``` ```3 days 2 hours and 34 minutes```
 
 This mean the player has already been joined for 3days 2 hours and 34 minutes to be able to rankup. The date format should be works to the year. ```reality-playtime 1y 2m 3d 4h 34m 4s```
 
