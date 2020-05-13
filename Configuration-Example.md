@@ -8,6 +8,8 @@ Shows all the information example of each ranks/prestiges/settings.yml configura
    name: 'Default'
    id: 1
    prefix: '&7Default'
+   permissions:
+   - 'essentials.balance'
    upgraded-commands:
    - 'broadcast {PLAYER} has reached to the Default Rank.'
 
@@ -31,6 +33,8 @@ messages:
  ```id:``` represent of the identifier to check what is higher. The more number, the more higher is the number.
 
  ```prefix:``` represent the prefix of the rank.
+
+ ```permissions:``` represent of what permission would you give. Only works with Vault permissions
 
  ```upgraded-commands:``` represent after you finally ranked up, it would run the commands
 
