@@ -36,9 +36,10 @@ messages:
 
 ```requirement:``` represent what requirement you need before rank up.
 
-**messages:**
-    ```requirements:``` represent messages send to the player what they need to do before rank up.
+### Messages
+
+ ```requirements:``` represent messages send to the player what they need to do before rank up.
     
-    ```apply:``` represent after they finally ranked up.
+ ```apply:``` represent after they finally ranked up.
     
-    ```confirmation:``` represent making a confirmation before they want to rank up.
+ ```confirmation:``` represent making a confirmation before they want to rank up.
