@@ -7,6 +7,6 @@ Here is the all The information of RankUP plugin!
 
 2. Put the RankUP.jar on your plugins.
 
-3. Start your server.
+3. Make sure Vault plugin is installed and Work with permissions + economy running in your server.
 
-4. And your done.
+4. Start your server. and done.
