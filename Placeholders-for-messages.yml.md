@@ -1,4 +1,4 @@
-Where the placeholders should be useful.
+Where the placeholders should be useful. Placeholders replacement is under progressing.
 
 
 | __Placeholder__ | __Description__ |
