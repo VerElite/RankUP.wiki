@@ -12,7 +12,8 @@ Where the placeholders should be useful. Placeholders replacement is under progr
 | ```{RANK_PAGES_MAXIMUM}```  | The max amount of pages  |
 | ```{CURRENT_PRESTIGE}```  | The player's rank name    |
 | ```{NEW_PRESTIGE}```  |  The new player's rank name   |
-| ```{DATE}```  |  The date player's time   |
+| ```{PLAYTIME}```  |  The date player's time   |
+| ```{DATE}```  |  The last update changed rank   |
 | ```{POSITION_RANK}```  | The position rank name of players in /topranks  |
 
 
