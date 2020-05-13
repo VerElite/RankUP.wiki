@@ -2,7 +2,7 @@
 
 Shows all the information example of each ranks/prestiges/settings.yml configurations
 
-## Rank's Configuration
+## Rank and Prestige Configuration Are the same
 
 ```currentRank:
    name: 'Default'
