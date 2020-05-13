@@ -30,7 +30,7 @@ messages:
 ```
  ```name:``` represent the name of the rank.
 
- ```id:``` represent of the identifier to check what is higher. The more number, the more higher is the number.
+ ```id:``` represent of the identifier to check what is higher. The more number, the more higher is the rank.
 
  ```prefix:``` represent the prefix of the rank.
 
