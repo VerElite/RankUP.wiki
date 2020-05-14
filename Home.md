@@ -1,5 +1,5 @@
 #            Welcome to the RankUP ```WIKI```
-Here is the all The information of RankUP plugin!
+Here is the all The information of RankUP plugin! Note! Prestige is not being release yet. wait till update coming on v1.0.3
 
 ## Installation
 
