@@ -38,7 +38,7 @@ messages:
 
  ```upgraded-commands:``` represent after you finally ranked up, it would run the commands
 
-```requirement:``` represent what requirement you need before rank up.
+```requirement:``` represent what requirement you need before rank up. [Available Requirements](https://github.com/VerElite/RankUP/wiki/Requirement-List)
 
 ### Messages
 
