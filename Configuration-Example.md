@@ -47,3 +47,20 @@ messages:
  ```apply:``` represent after they finally ranked up.
     
  ```confirmation:``` represent making a confirmation before they want to rank up.
+
+## Settings Configuration
+
+```
+settings:
+  prestiges:
+    # disable it to use normal rank.
+    usePrestige: true
+
+  topranking:
+    # If you set to 0 which means there would be unlimited pages from top to bottom
+    max-pages-each: 5
+```
+
+```usePrestige:``` ability for you to use prestige system or not. disable for normal ranks plugin.
+
+```max-pages-each:``` represent player's ranking, how many players should be shown of each page. example here 5. if reached out more than 5. it would create another page.
