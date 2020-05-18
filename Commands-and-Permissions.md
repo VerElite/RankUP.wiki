@@ -9,5 +9,5 @@
 | ```/prestige ```        | xrankup.command.prestige   | prestige up after reached maxed out rank.  |
 | ```/prestiges ```        | xrankup.command.prestiges  | shows all available prestiges. |
 | ```/erankup reload ```        | xrankup.admin  | reload all configuration at once  |
-| ``` ```        |   |  |
+| ```/userinfo <user> ```        | xrankup.command.userinfo  | View user's stats |
 | ``` ```        |   |  |
